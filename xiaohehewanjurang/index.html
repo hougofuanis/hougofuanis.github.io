@@ -1,0 +1,1024 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小赫赫玩具_益智积木拼装玩具_国产玩具品牌</title>
+<meta name="description" content="小赫赫玩具是专注3至12岁儿童成长的本土积木与益智拼装品牌，提供安全环保材质、分龄设计与亲子共玩体验。">
+<meta name="keywords" content="小赫赫玩具,益智积木,儿童拼装玩具,国产玩具品牌">
+<meta name="author" content="小赫赫玩具">
+<meta property="og:title" content="小赫赫玩具_益智积木拼装玩具_国产玩具品牌">
+<meta property="og:description" content="小赫赫玩具专注儿童益智积木与拼装玩具，安全材质、分龄设计、亲子共玩。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6df6;
+  --brand-dark:#1b48b5;
+  --brand-soft:#e8effe;
+  --accent:#ff9b3d;
+  --accent-soft:#fff2e3;
+  --ink:#1e2433;
+  --ink-2:#4d566b;
+  --ink-3:#7c8699;
+  --line:#e3e8f2;
+  --bg:#f6f8fd;
+  --white:#ffffff;
+  --radius:16px;
+  --radius-s:10px;
+  --shadow:0 10px 30px rgba(31,58,110,.09);
+  --shadow-h:0 16px 40px rgba(31,58,110,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.2px}
+h2{font-size:clamp(1.5rem,1.1rem + 1.6vw,2.15rem)}
+h3{font-size:clamp(1.12rem,.95rem + .55vw,1.35rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.container{width:92%;max-width:var(--maxw);margin-inline:auto}
+section{padding:clamp(46px,6vw,86px) 0;scroll-margin-top:78px}
+.section-alt{background:var(--white)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 18px;z-index:999;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+
+/* ---------- Header ---------- */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-dark),var(--brand));
+  color:#eaf1ff;font-size:.82rem;padding:7px 0;
+}
+.topbar .container{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;align-items:center}
+.topbar strong{color:#fff}
+.site-header{
+  position:sticky;top:0;z-index:80;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:14px;min-height:64px}
+.logo{
+  display:flex;align-items:center;gap:9px;font-size:1.18rem;font-weight:800;
+  color:var(--ink);letter-spacing:.5px;flex:0 0 auto;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(47,109,246,.35);
+}
+.nav-menu{display:flex;align-items:center;gap:4px;margin-left:auto;flex-wrap:wrap;transition:.25s}
+.nav-menu a{
+  padding:9px 13px;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-menu a:hover,.nav-menu a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-menu a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+  background:#fff;border-radius:11px;cursor:pointer;flex-direction:column;
+  align-items:center;justify-content:center;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 26px;border-radius:999px;font-weight:700;font-size:.95rem;cursor:pointer;
+  border:1.5px solid transparent;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(47,109,246,.3)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.btn-accent{background:var(--accent);color:#40260a;box-shadow:0 8px 22px rgba(255,155,61,.35)}
+.btn-accent:hover{background:#ff8a1e;transform:translateY(-2px);text-decoration:none;color:#40260a}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;padding:clamp(52px,7vw,96px) 0;
+  background:radial-gradient(1200px 500px at 12% 0%,#3b7bff 0%,transparent 60%),
+             linear-gradient(135deg,#1b3a86 0%,#2f6df6 55%,#5a93ff 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-100px;bottom:-140px;width:420px;height:420px;
+  background:radial-gradient(circle,rgba(255,155,61,.55),transparent 68%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,52px);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(2rem,1.3rem + 3vw,3.2rem);color:#fff;margin-bottom:.5em;text-shadow:0 3px 18px rgba(9,26,68,.3)}
+.hero h1 em{font-style:normal;color:#ffd79a}
+.hero-lead{font-size:clamp(1rem,.9rem + .5vw,1.16rem);color:#e5edff;max-width:52ch}
+.hero-badges{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 26px}
+.hero-badges span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:6px 14px;border-radius:999px;font-size:.83rem;backdrop-filter:blur(4px);
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-figure{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:22px;padding:14px;backdrop-filter:blur(6px);box-shadow:0 22px 50px rgba(8,24,60,.35);
+}
+.hero-figure img{border-radius:14px}
+.hero-figure figcaption{font-size:.8rem;color:#dbe6ff;margin-top:10px;text-align:center}
+
+/* ---------- Stats strip ---------- */
+.stats{background:var(--white);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:30px 0}
+.stat{padding:10px 6px;text-align:center;border-right:1px solid var(--line)}
+.stat:last-child{border-right:none}
+.stat b{display:block;font-size:clamp(1.4rem,1rem + 1.4vw,2rem);color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-3)}
+
+/* ---------- Section heads ---------- */
+.sec-head{max-width:760px;margin-bottom:34px}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.6px;
+  color:var(--brand-dark);background:var(--brand-soft);padding:4px 12px;border-radius:999px;margin-bottom:12px;
+}
+.sec-head p{color:var(--ink-2)}
+
+/* ---------- Card grid ---------- */
+.grid{display:grid;gap:22px}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-h);border-color:#c9d7f7}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-badge{
+  position:absolute;top:12px;left:12px;background:rgba(255,255,255,.92);color:var(--brand-dark);
+  font-size:.76rem;font-weight:800;padding:4px 11px;border-radius:999px;
+}
+.card-body{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1;gap:.6em}
+.card-body p{color:var(--ink-2);font-size:.93rem;margin:0}
+.card-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.card-tags i{
+  font-style:normal;font-size:.75rem;color:var(--ink-3);background:#f1f4fb;
+  padding:3px 9px;border-radius:6px;
+}
+.card-foot{margin-top:auto;padding-top:12px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.like-btn,.collect-btn{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.83rem;font-weight:600;padding:7px 13px;border-radius:999px;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.like-btn:hover,.collect-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.like-btn[aria-pressed="true"],.collect-btn[aria-pressed="true"]{
+  background:var(--accent-soft);border-color:var(--accent);color:#9a5406;
+}
+.like-btn .ic{color:var(--accent)}
+.price{margin-left:auto;font-weight:800;color:var(--brand-dark);font-size:.95rem}
+
+/* ---------- Filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:0;padding:11px 16px;border-radius:999px;border:1.5px solid var(--line);
+  font-family:inherit;font-size:.93rem;background:#fff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 4px rgba(47,109,246,.13)}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:8px 16px;font-size:.86rem;font-weight:700;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.86rem;color:var(--ink-3);margin-bottom:14px;min-height:1.4em}
+.empty-tip{
+  display:none;text-align:center;padding:36px 20px;border:1.5px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-3);background:#fff;
+}
+.empty-tip.show{display:block}
+
+/* ---------- Feature split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,54px);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.feature-list{display:grid;gap:16px;margin-top:20px}
+.feature-list li{
+  background:var(--white);border-left:4px solid var(--brand);border-radius:0 var(--radius-s) var(--radius-s) 0;
+  padding:14px 18px;box-shadow:0 4px 14px rgba(31,58,110,.06);
+}
+.feature-list li:nth-child(2n){border-left-color:var(--accent)}
+.feature-list b{display:block;margin-bottom:2px}
+.feature-list span{font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- Timeline ---------- */
+.timeline{position:relative;margin-top:10px;padding-left:28px}
+.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 26px 6px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-27px;top:9px;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline time{font-size:.82rem;font-weight:800;color:var(--accent);display:block}
+.timeline b{font-size:1rem}
+.timeline p{color:var(--ink-2);font-size:.93rem;margin:.2em 0 0}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:12px;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius-s);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:16px 52px 16px 20px;position:relative;
+  font-family:inherit;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q::after{
+  content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--brand);font-weight:700;transition:transform .25s;
+}
+.faq-q[aria-expanded="true"]::after{transform:translateY(-50%) rotate(45deg)}
+.faq-a{padding:0 20px;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease}
+.faq-a.open{max-height:420px;padding:0 20px 18px}
+.faq-a p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* ---------- Review / comments ---------- */
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;display:grid;gap:6px}
+.review-head{display:flex;align-items:center;gap:10px}
+.avatar{
+  width:38px;height:38px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),#7ba6ff);color:#fff;font-weight:800;font-size:.9rem;
+}
+.review-head b{font-size:.94rem}
+.review-head small{color:var(--ink-3);font-size:.8rem}
+.review p{color:var(--ink-2);font-size:.93rem;margin:0}
+.review-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,26px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:12px 22px;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:0 14px 34px rgba(13,22,45,.35);transition:opacity .28s,transform .28s;z-index:200;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#16203a;color:#c3cde3;padding:56px 0 26px;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:32px}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:14px}
+.site-footer a{color:#c3cde3}
+.site-footer a:hover{color:#fff;text-decoration:none}
+.foot-links li{margin-bottom:9px}
+.foot-bottom{
+  margin-top:38px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;color:#93a0be;font-size:.83rem;
+}
+
+/* ---------- Back to top ---------- */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 26px rgba(27,72,181,.4);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:.28s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-dark)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{max-width:560px;margin-inline:auto}
+  .split{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:6px}
+  .stat:nth-child(2){border-right:none}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav-menu{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:10px 4% 18px;gap:2px;
+    box-shadow:0 18px 30px rgba(31,58,110,.1);display:none;
+  }
+  .nav-menu.open{display:flex}
+  .nav-menu a{padding:13px 14px;font-size:1rem;border-radius:10px}
+  .nav-wrap{position:relative}
+  .topbar{font-size:.76rem}
+  .card-foot{gap:8px}
+  .price{margin-left:0}
+}
+@media (max-width:520px){
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr;gap:22px}
+  .hero-actions .btn{width:100%}
+  .to-top{right:14px;bottom:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="container">
+    <span>小赫赫玩具 · 益智积木与拼装玩具研发制造</span>
+    <span>全国包邮 <strong>满 199 元</strong> · 官方客服 400-800-6688</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#hero" aria-label="小赫赫玩具 首页">
+      <span class="logo-mark" aria-hidden="true">赫</span>
+      小赫赫玩具
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-menu" id="navMenu" aria-label="页面导航">
+      <a href="#hero" class="active">首页</a>
+      <a href="#products">产品系列</a>
+      <a href="#craft">材质工艺</a>
+      <a href="#age">分龄阶梯</a>
+      <a href="#story">品牌故事</a>
+      <a href="#news">品牌动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="hero">
+  <div class="container hero-grid">
+    <div>
+      <h1>小赫赫玩具：让每一次<em>拼装</em>都长出想象力</h1>
+      <p class="hero-lead">
+        小赫赫玩具是一个专注 3 至 12 岁儿童成长陪伴的益智积木品牌。我们把圆角工艺、无味环保用料与阶梯式难度设计放进每一块颗粒里，
+        让孩子在拼、拆、再创造的过程中练习手眼协调、空间想象和面对困难时的耐心。
+      </p>
+      <div class="hero-badges">
+        <span>环保 ABS 材质</span>
+        <span>全圆角打磨</span>
+        <span>3-12 岁分龄设计</span>
+        <span>可亲子共玩</span>
+        <span>一年质保换新</span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-accent" href="#products">浏览产品系列</a>
+        <a class="btn btn-ghost" href="#craft">了解材质工艺</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=900&q=70"
+           alt="小赫赫玩具彩色益智积木拼装成品摆放在浅色桌面上" width="900" height="600" loading="eager">
+      <figcaption>小赫赫玩具经典搭建系列 · 孩子独立完成的城市街景作品</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="stats" aria-label="品牌数据">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat"><b>1600万+</b><span>累计售出积木颗粒</span></div>
+      <div class="stat"><b>38</b><span>自主研发产品款型</span></div>
+      <div class="stat"><b>92%</b><span>家长复购与推荐意向</span></div>
+      <div class="stat"><b>11 年</b><span>专注儿童玩具制造</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="products" class="section-alt">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">PRODUCTS</span>
+      <h2>小赫赫玩具产品系列</h2>
+      <p>
+        从入门阶段的认知积木到高颗粒数的场景拼搭，小赫赫玩具用清晰的难度梯度，让孩子不会因为太难而放弃，也不会因为太简单而厌倦。
+        你可以用下面的搜索框或标签，快速找到适合年龄与兴趣的拼装玩具。
+      </p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="产品筛选">
+      <label for="searchInput" class="skip">搜索产品</label>
+      <input type="search" id="searchInput" placeholder="搜索：积木 / 轨道 / 城市 / 大颗粒…" autocomplete="off">
+      <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+      <button class="chip" data-tag="入门" aria-pressed="false">入门大颗粒</button>
+      <button class="chip" data-tag="拼装" aria-pressed="false">拼装进阶</button>
+      <button class="chip" data-tag="轨道" aria-pressed="false">轨道机械</button>
+      <button class="chip" data-tag="城市" aria-pressed="false">城市场景</button>
+    </div>
+    <p class="filter-note" id="filterNote" aria-live="polite">当前展示全部 6 款产品。</p>
+
+    <div class="grid" id="productGrid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))">
+
+      <article class="card" data-tags="入门">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?auto=format&fit=crop&w=700&q=70"
+               alt="小赫赫玩具大颗粒认知积木套装，适合幼儿抓握的圆润颗粒" loading="lazy" width="700" height="440">
+          <span class="card-badge">3-5 岁</span>
+        </div>
+        <div class="card-body">
+          <h3>小赫赫玩具 · 大颗粒认知套装</h3>
+          <p>颗粒直径加大三分之一，边缘全部做圆角处理，小手抓握不费力。内含 12 张图形卡，从色块配对过渡到简单组合。</p>
+          <div class="card-tags"><i>48 颗粒</i><i>无毒无味</i><i>图形卡 12 张</i></div>
+          <div class="card-foot">
+            <button class="like-btn" aria-pressed="false" data-base="286"><span class="ic" aria-hidden="true">♥</span> 点赞 <b>286</b></button>
+            <button class="collect-btn" aria-pressed="false">收藏</button>
+            <span class="price">¥ 129</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="拼装">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1611606063065-ee7946f0787a?auto=format&fit=crop&w=700&q=70"
+               alt="小赫赫玩具基础拼装系列积木颗粒正在被孩子组装成建筑造型" loading="lazy" width="700" height="440">
+          <span class="card-badge">5-8 岁</span>
+        </div>
+        <div class="card-body">
+          <h3>小赫赫玩具 · 基础拼装进阶装</h3>
+          <p>从平面拼到最后一步的立体结构，说明书按“三步一提示”排版，孩子自己就能看懂，家长只需在旁边搭把手。</p>
+          <div class="card-tags"><i>320 颗粒</i><i>立体组合</i><i>图文步骤</i></div>
+          <div class="card-foot">
+            <button class="like-btn" aria-pressed="false" data-base="412"><span class="ic" aria-hidden="true">♥</span> 点赞 <b>412</b></button>
+            <button class="collect-btn" aria-pressed="false">收藏</button>
+            <span class="price">¥ 199</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="轨道 拼装">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1545558014-8692077e9b5c?auto=format&fit=crop&w=700&q=70"
+               alt="小赫赫玩具轨道机械系列拼装完成后的滑道小车场景" loading="lazy" width="700" height="440">
+          <span class="card-badge">6-10 岁</span>
+        </div>
+        <div class="card-body">
+          <h3>小赫赫玩具 · 轨道机械组合</h3>
+          <p>坡道、转弯、回环三段可自由拼接，孩子需要自己判断重心与坡度才能让小车顺利跑完一圈，失败一次就是一次实验。</p>
+          <div class="card-tags"><i>510 颗粒</i><i>重力滑道</i><i>结构搭建</i></div>
+          <div class="card-foot">
+            <button class="like-btn" aria-pressed="false" data-base="538"><span class="ic" aria-hidden="true">♥</span> 点赞 <b>538</b></button>
+            <button class="collect-btn" aria-pressed="false">收藏</button>
+            <span class="price">¥ 329</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="城市">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1581235720704-06d3acfcb36f?auto=format&fit=crop&w=700&q=70"
+               alt="小赫赫玩具城市场景系列拼装出的街景与人物小颗粒组合" loading="lazy" width="700" height="440">
+          <span class="card-badge">7-10 岁</span>
+        </div>
+        <div class="card-body">
+          <h3>小赫赫玩具 · 城市街景系列</h3>
+          <p>面包店、消防站、天桥与地铁口，一件一件把生活里见到的东西重新拼出来。附带 6 个人偶，适合多个孩子分工合作。</p>
+          <div class="card-tags"><i>760 颗粒</i><i>6 人偶</i><i>协作玩法</i></div>
+          <div class="card-foot">
+            <button class="like-btn" aria-pressed="false" data-base="604"><span class="ic" aria-hidden="true">♥</span> 点赞 <b>604</b></button>
+            <button class="collect-btn" aria-pressed="false">收藏</button>
+            <span class="price">¥ 459</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="拼装 城市">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1560343090-f0409e92791a?auto=format&fit=crop&w=700&q=70"
+               alt="小赫赫玩具收藏级街角书店积木模型，细节丰富的橱窗与招牌" loading="lazy" width="700" height="440">
+          <span class="card-badge">9-12 岁</span>
+        </div>
+        <div class="card-body">
+          <h3>小赫赫玩具 · 街角书店收藏款</h3>
+          <p>把一本书的封面都做成了可换的印刷件，橱窗、雨棚、二层露台逐层搭建，适合已经玩过基础款、想要挑战细节的孩子。</p>
+          <div class="card-tags"><i>1120 颗粒</i><i>可换印刷件</i><i>收藏展示</i></div>
+          <div class="card-foot">
+            <button class="like-btn" aria-pressed="false" data-base="347"><span class="ic" aria-hidden="true">♥</span> 点赞 <b>347</b></button>
+            <button class="collect-btn" aria-pressed="false">收藏</button>
+            <span class="price">¥ 699</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="入门 轨道">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1558060370-d644479cb6f7?auto=format&fit=crop&w=700&q=70"
+               alt="小赫赫玩具亲子共玩套装，家长与孩子一起搭建积木球道" loading="lazy" width="700" height="440">
+          <span class="card-badge">亲子共玩</span>
+        </div>
+        <div class="card-body">
+          <h3>小赫赫玩具 · 亲子共玩球道</h3>
+          <p>两套独立色系颗粒，家长一套孩子一套，一起搭同一条球道。少了一颗粒也不必着急，套装内附 8 颗备用件。</p>
+          <div class="card-tags"><i>240 颗粒</i><i>双色分工</i><i>备用件 8 颗</i></div>
+          <div class="card-foot">
+            <button class="like-btn" aria-pressed="false" data-base="219"><span class="ic" aria-hidden="true">♥</span> 点赞 <b>219</b></button>
+            <button class="collect-btn" aria-pressed="false">收藏</button>
+            <span class="price">¥ 259</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="empty-tip" id="emptyTip">没有找到匹配的拼装玩具，换个关键词试试，例如“轨道”“城市”或“入门”。</div>
+  </div>
+</section>
+
+<section id="craft">
+  <div class="container split">
+    <figure>
+      <img src="https://images.unsplash.com/photo-1606761568499-6d2451b23c66?auto=format&fit=crop&w=900&q=70"
+           alt="小赫赫玩具生产车间里正在检验积木颗粒的圆角度与拼插松紧度" loading="lazy" width="900" height="620">
+    </figure>
+    <div>
+      <div class="sec-head" style="margin-bottom:16px">
+        <span class="eyebrow">CRAFTSMANSHIP</span>
+        <h2>材质与工艺，是玩具被反复握住的理由</h2>
+        <p>
+          小赫赫玩具的每一批原料进入车间前都要留样，每一批成品下线前都要抽检拼插力与表面圆角。
+          我们希望玩具能被孩子玩上三五年，而不是拆开一次就松垮掉件。
+        </p>
+      </div>
+      <ul class="feature-list">
+        <li><b>原料批批留样</b><span>采用食品接触级适用的 ABS 原料，气味与外观先做感官初检，再进入注塑环节。</span></li>
+        <li><b>全圆角打磨</b><span>所有凸起与凹槽边缘做倒圆处理，手持、趴地玩耍时不易割手，也不易刮伤桌面与地板。</span></li>
+        <li><b>拼插力双向控制</b><span>颗粒之间既不能太松导致掉件，也不能太紧让孩子插不进去，出厂前逐型做拉力测试。</span></li>
+        <li><b>可拆型模具保养</b><span>模具定期拆解清洗，避免色料残留造成的颗粒色差，也保证批次之间颜色稳定。</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="age" class="section-alt">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">AGE GUIDE</span>
+      <h2>分龄阶梯：不同年龄该玩哪种小赫赫玩具</h2>
+      <p>
+        年龄只是参考，孩子的动手意愿才是关键。下面这份阶梯说明，帮助家长在第一次选购时不必反复比较，
+        也能在孩子玩腻之后顺畅地往下一级挑选。
+      </p>
+    </div>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))">
+      <article class="card">
+        <div class="card-body">
+          <h3>3-5 岁 · 认识颜色与形状</h3>
+          <p>重点是“抓得住、放得稳”。这一阶段的小赫赫玩具以大颗粒为主，配件数量少、目标单一，孩子三五分钟就能完成一次小小的成功。</p>
+          <div class="card-tags"><i>大颗粒</i><i>少配件</i><i>短任务</i></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>5-8 岁 · 跟随步骤完成拼装</h3>
+          <p>开始接触图文说明书，学习数颗粒、找对称、按顺序安装。小赫赫玩具在这一阶段增加了立体结构与可动件的拼接，训练空间感。</p>
+          <div class="card-tags"><i>图文步骤</i><i>立体组合</i><i>可动件</i></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>8-10 岁 · 规则与协作</h3>
+          <p>开始理解坡道、连杆和简单机械原理。小赫赫玩具的轨道系列鼓励重复试验，让孩子体验“拆掉重装”也是解决问题的一种办法。</p>
+          <div class="card-tags"><i>机械结构</i><i>重复试验</i><i>多人协作</i></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>10-12 岁 · 独立创作与展示</h3>
+          <p>颗粒数增加，细节铺陈成为乐趣。孩子会自己改动图纸、增加屋檐或延伸街道，成品摆在书桌上，也是他们给自己的小小奖杯。</p>
+          <div class="card-tags"><i>高颗粒数</i><i>自由改造</i><i>桌面陈列</i></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="story">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">OUR STORY</span>
+      <h2>小赫赫玩具的十一年</h2>
+      <p>从一个代工小车间到拥有自主模具与设计团队的品牌，小赫赫玩具走的每一步都不算快，但每一步都留得住。</p>
+    </div>
+    <div class="split" style="align-items:start">
+      <div>
+        <ul class="timeline">
+          <li>
+            <time>2015 年</time>
+            <b>车间起步</b>
+            <p>最初只有四台注塑机，为周边玩具厂做基础颗粒加工，慢慢开始琢磨怎样让颗粒的边缘更圆润。</p>
+          </li>
+          <li>
+            <time>2018 年</time>
+            <b>第一套自主模具</b>
+            <p>推出大颗粒认知款，第一次以完整产品面向家庭。家长反馈里出现最多的一句话是“终于不怕孩子咬了”。</p>
+          </li>
+          <li>
+            <time>2021 年</time>
+            <b>建立拼插力检测室</b>
+            <p>把原本靠手感判断的松紧度，变成了可量化的出厂数据，批次间的稳定度明显提升。</p>
+          </li>
+          <li>
+            <time>2024 年</time>
+            <b>轨道机械系列上市</b>
+            <p>研发耗时两年，重做了七版滑道坡度，最终让小车能在合理用力下顺利跑完全程。</p>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <figure style="margin:0 0 20px;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)">
+          <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=900&q=70"
+               alt="小赫赫玩具设计团队在桌面上讨论积木结构方案" loading="lazy" width="900" height="600">
+        </figure>
+        <p>
+          小赫赫玩具的设计团队里，有一部分成员自己也做家长。他们把孩子玩积木时卡住的瞬间写在白板上：
+          “找不到那一片”“插反了拆不下来”“说明书看不懂”。这些句子后来都变成了产品修改清单上的条目。
+        </p>
+        <p>
+          我们并不追求立刻让孩子拼出多么华丽的作品，而更在意他们愿不愿意再来一次。所以小赫赫玩具的包装上从来不放复杂的成品大图，
+          而是把最基础的搭建步骤印在盒侧，让孩子先从一个小目标开始。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="news" class="section-alt">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">NEWS</span>
+      <h2>品牌动态与家长反馈</h2>
+      <p>来自小赫赫玩具的近期消息，以及家长在试用后留下的真实评价。</p>
+    </div>
+
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-bottom:28px">
+      <article class="card">
+        <div class="card-body">
+          <h3>冬季拼装季 · 城市系列补货完成</h3>
+          <p>街角书店与消防站两款收藏级模型完成新一轮投产，备用件包同步增加至 12 颗，年内下单用户均可申请补件登记。</p>
+          <div class="card-tags"><i>2026-12-01</i><i>补货通知</i></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>亲子共玩球道升级第二版说明书</h3>
+          <p>新版说明书把原来一整页的步骤拆成了四段，每段末尾增加一个自查小框，帮助家长确认这一步是否已经装到位。</p>
+          <div class="card-tags"><i>2026-11-24</i><i>说明书升级</i></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>小赫赫玩具拼装小课堂开课</h3>
+          <p>面向家长的每月一次线上答疑，讲解如何引导孩子面对“拼不起来”的挫败感，报名入口在官网客服处开放。</p>
+          <div class="card-tags"><i>2026-11-15</i><i>活动公告</i></div>
+        </div>
+      </article>
+    </div>
+
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))">
+      <div class="review">
+        <div class="review-head">
+          <span class="avatar" aria-hidden="true">林</span>
+          <div><b>林女士</b><br><small>6 岁孩子的妈妈 · 基础拼装进阶装</small></div>
+        </div>
+        <p>孩子第一次按照说明书自己拼完了整座小房子，中间拆了两次也没发火。颗粒的松紧度刚好，不会一碰就掉。</p>
+        <div class="review-actions">
+          <button class="like-btn" aria-pressed="false" data-base="73"><span class="ic" aria-hidden="true">♥</span> 有用 <b>73</b></button>
+        </div>
+      </div>
+      <div class="review">
+        <div class="review-head">
+          <span class="avatar" aria-hidden="true">周</span>
+          <div><b>周先生</b><br><small>8 岁孩子的爸爸 · 轨道机械组合</small></div>
+        </div>
+        <p>滑道跑了二十多次才调顺，孩子自己找到了坡度的问题。比买现成的电动玩具更有意思，也安静得多。</p>
+        <div class="review-actions">
+          <button class="like-btn" aria-pressed="false" data-base="96"><span class="ic" aria-hidden="true">♥</span> 有用 <b>96</b></button>
+        </div>
+      </div>
+      <div class="review">
+        <div class="review-head">
+          <span class="avatar" aria-hidden="true">陈</span>
+          <div><b>陈老师</b><br><small>幼儿园中班教师 · 大颗粒认知套装</small></div>
+        </div>
+        <p>课堂上三十个孩子一起用，反复插拔之后颗粒也没变形。颜色区分明确，配对类活动组织起来很省事。</p>
+        <div class="review-actions">
+          <button class="like-btn" aria-pressed="false" data-base="58"><span class="ic" aria-hidden="true">♥</span> 有用 <b>58</b></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>选购小赫赫玩具前的常见问题</h2>
+      <p>点击问题即可展开查看解答，若仍未解决，可通过页面底部的联系方式与我们沟通。</p>
+    </div>
+
+    <div class="faq">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">小赫赫玩具的颗粒适合多大的孩子？</button>
+        <div class="faq-a"><p>产品按年龄分为大颗粒入门款、基础拼装款和细节丰富的进阶款。大颗粒款面向 3 岁以上，颗粒直径较大、数量较少；进阶款普遍面向 6 岁以上，含有小尺寸配件，请在成人陪同下使用。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">颗粒有气味或毛刺怎么办？</button>
+        <div class="faq-a"><p>小赫赫玩具采用批批抽检的方式控制原料，正常情况下开箱仅有极轻微原料味，通风放置后即会散去。如遇到明显异味或边缘毛刺，可在购买平台申请换新，并在备注中写明批次号，我们会同步排查该批次。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">说明书丢了还能重新获取吗？</button>
+        <div class="faq-a"><p>可以。每款产品的说明书都会在官网持续更新，联系客服提供型号与购买记录后，我们会发送电子版图文步骤，也可以申请补寄纸质版。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">不同系列之间的颗粒能互相拼插吗？</button>
+        <div class="faq-a"><p>同一尺寸体系下的产品可以通用。大颗粒入门款与标准颗粒款之间规格不同，无法互插。购买时可以查看产品页标注的颗粒体系，收藏款与基础款使用的是同一体系，可以混合搭建。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">缺少零件如何处理？</button>
+        <div class="faq-a"><p>在收到货物后的一年内，可通过客服登记补件，提供型号、缺失件编号与照片，我们会免费寄出对应零件。多数套装本身已附带备用件包，可先从中查找。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">孩子玩过一段时间就不再感兴趣，有没有建议？</button>
+        <div class="faq-a"><p>可以把已经拼好的作品故意“松一层”，让孩子独立完成修复；也可以把两套产品的零件混在一起，让孩子重新分类。小赫赫玩具的多数款型都留有扩展接口，沿着接口往外搭，作品可以一直变大。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section-alt">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">CONTACT</span>
+      <h2>与我们一起把小赫赫玩具做得更好</h2>
+      <p>
+        孩子的一句话，往往比一整套问卷更有价值。如果你在使用小赫赫玩具的过程中发现了拼装顺序、说明书或结构上的问题，
+        欢迎把它告诉我们。
+      </p>
+    </div>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))">
+      <div class="card"><div class="card-body">
+        <h3>官方客服</h3>
+        <p>400-800-6688，工作日 9:00 至 18:00 接听，可咨询选购、补件与说明书申请。</p>
+        <div class="card-foot"><a class="btn btn-primary" href="tel:4008006688">一键拨号</a></div>
+      </div></div>
+      <div class="card"><div class="card-body">
+        <h3>售后与换新</h3>
+        <p>签收一年内出现断件、缺件或结构异常，凭购买记录申请换新或补件，运费由品牌承担。</p>
+        <div class="card-foot"><a class="btn btn-ghost" href="#faq">查看常见问题</a></div>
+      </div></div>
+      <div class="card"><div class="card-body">
+        <h3>投稿与建议</h3>
+        <p>无论是拼搭改造方案，还是对说明书的修改意见，都可以把它整理成文字或照片发给我们。</p>
+        <div class="card-foot">
+          <button class="btn btn-accent" id="copyLinkBtn" type="button">复制本页链接</button>
+        </div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>小赫赫玩具</h4>
+        <p>专注 3 至 12 岁儿童益智积木与拼装玩具的研发、制造与家庭场景服务。我们相信，玩具被反复拿起、拆开、再装回去，才算是真正产生了价值。</p>
+      </div>
+      <div>
+        <h4>产品导航</h4>
+        <ul class="foot-links">
+          <li><a href="#products">产品系列</a></li>
+          <li><a href="#craft">材质工艺</a></li>
+          <li><a href="#age">分龄阶梯</a></li>
+          <li><a href="#story">品牌故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul class="foot-links">
+          <li><a href="#news">品牌动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系我们</a></li>
+          <li><a href="#contact">补件登记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul class="foot-links">
+          <li>客服电话：400-800-6688</li>
+          <li>服务时间：工作日 9:00-18:00</li>
+          <li>售后邮箱：service@xiaohehe-toys.cn</li>
+          <li>交付说明：满 199 元全国包邮</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 小赫赫玩具 版权所有</span>
+      <span>安全提示：含小尺寸配件的拼装玩具请在成人陪同下使用</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "@id": "https://www.xiaohehe-toys.cn/#brand",
+      "name": "小赫赫玩具",
+      "description": "小赫赫玩具是专注3至12岁儿童成长的本土益智积木与拼装玩具品牌。",
+      "slogan": "让每一次拼装都长出想象力",
+      "url": "https://www.xiaohehe-toys.cn/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.xiaohehe-toys.cn/#website",
+      "url": "https://www.xiaohehe-toys.cn/",
+      "name": "小赫赫玩具",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.xiaohehe-toys.cn/#brand" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "小赫赫玩具的颗粒适合多大的孩子？",
+          "acceptedAnswer": { "@type": "Answer", "text": "大颗粒入门款面向3岁以上，进阶款普遍面向6岁以上并含小尺寸配件，请在成人陪同下使用。" }
+        },
+        {
+          "@type": "Question",
+          "name": "缺少零件如何处理？",
+          "acceptedAnswer": { "@type": "Answer", "text": "签收一年内可通过客服登记补件，提供型号、缺失件编号与照片即可免费寄出对应零件。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function () {
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var navMenu = document.getElementById("navMenu");
+  navToggle.addEventListener("click", function () {
+    var open = navMenu.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.setAttribute("aria-label", open ? "关闭导航菜单" : "打开导航菜单");
+  });
+  navMenu.addEventListener("click", function (e) {
+    if (e.target.tagName === "A" && window.innerWidth <= 768) {
+      navMenu.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove("show");
+    }, 2200);
+  }
+
+  /* 点赞与收藏 */
+  document.addEventListener("click", function (e) {
+    var likeBtn = e.target.closest(".like-btn");
+    if (likeBtn) {
+      var pressed = likeBtn.getAttribute("aria-pressed") === "true";
+      var numEl = likeBtn.querySelector("b");
+      var base = parseInt(likeBtn.getAttribute("data-base"), 10) || 0;
+      likeBtn.setAttribute("aria-pressed", pressed ? "false" : "true");
+      if (numEl) numEl.textContent = pressed ? base : base + 1;
+      showToast(pressed ? "已取消点赞" : "感谢你的点赞，已记录");
+      return;
+    }
+    var collectBtn = e.target.closest(".collect-btn");
+    if (collectBtn) {
+      var on = collectBtn.getAttribute("aria-pressed") === "true";
+      collectBtn.setAttribute("aria-pressed", on ? "false" : "true");
+      collectBtn.textContent = on ? "收藏" : "已收藏";
+      showToast(on ? "已从收藏中移除" : "已加入我的收藏");
+    }
+  });
+
+  /* 产品搜索与标签筛选 */
+  var searchInput = document.getElementById("searchInput");
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#productGrid .card"));
+  var note = document.getElementById("filterNote");
+  var emptyTip = document.getElementById("emptyTip");
+  var activeTag = "全部";
+
+  function normalize(s) { return (s || "").trim().toLowerCase(); }
+
+  function applyFilter() {
+    var keyword = normalize(searchInput.value);
+    var visible = 0;
+    cards.forEach(function (card) {
+      var tags = card.getAttribute("data-tags") || "";
+      var text = normalize(card.textContent + " " + tags);
+      var tagOk = activeTag === "全部" || tags.indexOf(activeTag) > -1;
+      var keyOk = keyword === "" || text.indexOf(keyword) > -1;
+      var show = tagOk && keyOk;
+      card.style.display = show ? "" : "none";
+      if (show) visible++;
+    });
+    emptyTip.classList.toggle("show", visible === 0);
+    note.textContent = visible === 0
+      ? "没有匹配的结果，请调整关键词或标签。"
+      : "当前展示 " + visible + " 款小赫赫玩具产品" + (activeTag !== "全部" ? "（标签：" + activeTag + "）" : "") + (keyword ? "（关键词：" + searchInput.value.trim() + "）" : "") + "。";
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      chips.forEach(function (c) { c.setAttribute("aria-pressed", "false"); });
+      chip.setAttribute("aria-pressed", "true");
+      activeTag = chip.getAttribute("data-tag");
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener("input", applyFilter);
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll(".faq-q").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var expanded = btn.getAttribute("aria-expanded") === "true";
+      btn.setAttribute("aria-expanded", expanded ? "false" : "true");
+      var panel = btn.nextElementSibling;
+      panel.classList.toggle("open", !expanded);
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById("copyLinkBtn");
+  copyBtn.addEventListener("click", function () {
+    var url = window.location.href;
+    function ok() { showToast("页面链接已复制到剪贴板"); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(ok).catch(function () { showToast("复制失败，请手动复制地址栏链接"); });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); ok(); } catch (err) { showToast("复制失败，请手动复制地址栏链接"); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function () {
+    toTop.classList.toggle("show", window.scrollY > 520);
+  });
+  toTop.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(navMenu.querySelectorAll("a"));
+  var sections = navLinks.map(function (a) { return document.querySelector(a.getAttribute("href")); });
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var id = "#" + entry.target.id;
+        navLinks.forEach(function (a) {
+          a.classList.toggle("active", a.getAttribute("href") === id);
+        });
+      });
+    }, { rootMargin: "-45% 0px -50% 0px", threshold: 0 });
+    sections.forEach(function (s) { if (s) io.observe(s); });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
